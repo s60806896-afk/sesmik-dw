@@ -1,0 +1,54 @@
+name: ETL Seismisitas (USGS + BMKG)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Rentang hari data USGS"
+        default: "7"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etl-seismik
+  cancel-in-progress: false
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependency
+        run: pip install -r requirements.txt
+
+      - name: Unit test
+        run: python -m unittest discover -s tests -v
+
+      - name: Jalankan ETL
+        run: python etl/pipeline.py --days "${{ github.event.inputs.days || '7' }}"
+
+      - name: Simpan hasil sebagai artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: warehouse-${{ github.run_number }}
+          path: data/
+
+      - name: Commit hasil ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "chore(etl): update warehouse $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
