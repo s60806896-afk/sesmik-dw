@@ -1,8 +1,10 @@
 event_id,tanggal,jam_wib,nama_zona,lokasi_teks,magnitudo,kedalaman_km,skor_risiko,nama_tingkat,rekomendasi_mitigasi
 USGS-us7000tymu,2026-11-17,4,Maluku,"147 km WSW of Tual, Indonesia",6.6,68.0,76.9,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
+BMKG-e2e19f0f476c,2026-12-19,13,Maluku,Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur,5.9,15.0,65.0,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 USGS-us7000tyxi,2026-11-18,11,Bali & Nusa Tenggara,"42 km NNE of Ruteng, Indonesia",5.8,10.0,63.3,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 BMKG-f3ed15a26dfa,2026-11-18,11,Bali & Nusa Tenggara,49 km TimurLaut RUTENG-MANGGARAI-NTT,5.8,10.0,63.3,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 BMKG-18b24fc86fa0,2026-10-08,15,Perairan & Luar Wilayah,230 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT,5.8,10.0,63.3,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
+USGS-us7000u78j,2026-12-19,13,Maluku,"252 km SE of Masohi, Indonesia",5.7,10.0,61.7,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 BMKG-e1db1d95957d,2026-10-11,10,Jawa,193 km BaratDaya KAB-SUKABUMI-JABAR,5.7,10.0,61.7,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 BMKG-826decebe1dd,2026-11-26,16,Bali & Nusa Tenggara,230 km Tenggara SUMBAWABARAT-NTB,5.6,10.0,60.0,Sangat Tinggi,"Darurat: aktifkan tanggap darurat, evakuasi area pesisir bila berpotensi tsunami, kerahkan tim SAR."
 BMKG-7769c89bba91,2026-12-03,18,Bali & Nusa Tenggara,35 km TimurLaut MBAY-NAGEKEO-NTT,5.5,10.0,58.3,Tinggi,"Siaga: aktifkan posko, inspeksi bangunan & infrastruktur vital, sebarkan peringatan ke masyarakat."
