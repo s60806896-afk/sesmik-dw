@@ -1,10 +1,10 @@
 kategori_magnitudo,kelas_kedalaman,jumlah_gempa
 Mikro,Dangkal,6
 Minor,Dangkal,26
-Ringan,Dangkal,106
+Ringan,Dangkal,108
 Ringan,Menengah,53
 Ringan,Dalam,11
-Sedang,Dangkal,63
+Sedang,Dangkal,64
 Sedang,Menengah,18
 Sedang,Dalam,9
 Kuat,Dangkal,1
